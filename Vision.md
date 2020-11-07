@@ -1,0 +1,1 @@
+The vision of this project is to have a plethora of #machine-Learning-models will day-to-day, simple, and everyday classifiers. 
